@@ -1,6 +1,6 @@
 # Present-day surveys
 
-This snapshot covers 109 approach routes and 116 additional districts in Time Fly. An approach combines overlapping squares around the flight target, the centre and the camera. Of the [116 districts](buildings/districts.json), 92 cover 3 km × 3 km and 24 cover 10 km × 10 km. Roads extend to whole source tiles. The pier survey extends 200 m beyond each district and also includes five port sites.
+This snapshot covers 109 approach routes and 116 additional districts in Time Fly. An approach combines overlapping squares around the flight target, the centre and the camera. Each [district](buildings/districts.json) covers 10 km × 10 km. Overlapping windows share buildings, with the flight approaches taking precedence. Roads extend to whole source tiles. The pier survey extends 200 m beyond each district and also includes five port sites.
 
 The game uses the indexes to locate nearby data. [packs.json](packs.json) lists the file length in bytes and the SHA-256 digest of each pack as stored, using paths relative to the repository root. Pin the containing Git commit alongside the manifest. Pack numbers can change after a bake.
 
