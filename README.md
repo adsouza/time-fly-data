@@ -4,7 +4,7 @@ This repository distributes historical and present-day survey geometry for [Time
 
 ## Attribution and licence
 
-Historical map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). The derived databases, indexes and date ledgers are available under the [Open Database Licence 1.0](https://opendatacommons.org/licenses/odbl/1-0/). The source is the [December 7, 2026 planet](https://planet.openstreetmap.org/pbf/planet-261207.osm.pbf).
+Dated OpenStreetMap data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). The derived databases, indexes and date ledgers are available under the [Open Database Licence 1.0](https://opendatacommons.org/licenses/odbl/1-0/). The source is the [December 7, 2026 planet](https://planet.openstreetmap.org/pbf/planet-261207.osm.pbf).
 
 ## Present-day surveys
 
@@ -13,7 +13,15 @@ Historical map data © [OpenStreetMap contributors](https://www.openstreetmap.or
 - `modern-piers/` contains 5 waterfront packs.
 - [Modern sources](sources/modern/) includes the indexes, source records, checksums and attribution for these three separate databases.
 
-## Historical surveys
+## OpenHistoricalMap surveys
+
+The [OpenHistoricalMap inventory and credits](sources/historical/) cover buildings, industrial sites, roads and political geography. Feature-specific terms apply. The game pins these files separately from the dated OpenStreetMap surveys.
+
+## Visual references
+
+The [screenshot index](screenshots/) links to 370 review images organized by their original test folders. The game does not download these images during play.
+
+## Dated OpenStreetMap surveys
 
 - `osm-buildings/` contains 2,625 independently downloadable building packs.
 - `osm-roads/` contains 1,164 road and path packs.
