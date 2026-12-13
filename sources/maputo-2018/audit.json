@@ -1,0 +1,19 @@
+{
+  "bbox": "32.520,-25.999,32.598,-25.927",
+  "buildings": {
+    "first": 2625,
+    "frames": 154,
+    "included.Maputo": 38702,
+    "merged-outer": 3,
+    "packs": 5,
+    "stages": 38702
+  },
+  "last_edit": "2018-12-31T18:41:52Z",
+  "roads": {
+    "first": 1164,
+    "frames": 28,
+    "included.Maputo": 2098,
+    "packs": 1
+  },
+  "sha256": "16361fe3f32d483d87df307ced2dc9adcd7f07ddaca61354d9442026d237d718"
+}
