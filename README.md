@@ -4,7 +4,7 @@ This repository distributes historical and present-day survey geometry for [Time
 
 ## Attribution and licence
 
-Dated OpenStreetMap data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). The derived databases, indexes and date ledgers are available under the [Open Database Licence 1.0](https://opendatacommons.org/licenses/odbl/1-0/). The source is the [December 7, 2026 planet](https://planet.openstreetmap.org/pbf/planet-261207.osm.pbf).
+Dated OpenStreetMap data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). The derived databases, indexes and date ledgers are available under the [Open Database Licence 1.0](https://opendatacommons.org/licenses/odbl/1-0/). The worldwide source is the [December 7, 2026 planet](https://planet.openstreetmap.org/pbf/planet-261207.osm.pbf).
 
 ## Present-day surveys
 
@@ -23,8 +23,9 @@ The [screenshot index](screenshots/) links to 370 review images organized by the
 
 ## Dated OpenStreetMap surveys
 
-- `osm-buildings/` contains 2,625 independently downloadable building packs.
-- `osm-roads/` contains 1,164 road and path packs.
-- `sources/buildings/` and `sources/roads/` contain the spatial and temporal indexes, selection counts and compressed ledgers of original date tags.
+- `osm-buildings/` contains 2,630 independently downloadable building packs.
+- `osm-roads/` contains 1,165 road and path packs.
+- `sources/buildings/` and `sources/roads/` contain the spatial and temporal indexes, worldwide selection counts and compressed ledgers of original date tags.
+- [Maputo in 2018](sources/maputo-2018/) contributes one additional road pack and five building packs to those totals, with separate observation ledgers and source attribution.
 
 See the [selection rules, pack format and reproduction instructions](https://github.com/adsouza/time-fly/tree/main/data/osm/history) in the game repository. A feature's date does not guarantee that its modern shape matches the historical one.
