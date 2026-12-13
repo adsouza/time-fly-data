@@ -1,12 +1,19 @@
 # Time Fly survey data
 
-This repository distributes historical building, street and path geometry for [Time Fly](https://github.com/adsouza/time-fly). The game requests nearby packs by commit. Full desktop installations include the complete dataset.
+This repository distributes historical and present-day survey geometry for [Time Fly](https://github.com/adsouza/time-fly). The game requests nearby historical packs by commit. The present-day packs have their own [manifest and credits](sources/modern/).
 
 ## Attribution and licence
 
-Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). The derived databases, indexes and date ledgers are available under the [Open Database Licence 1.0](https://opendatacommons.org/licenses/odbl/1-0/). The source is the [December 7, 2026 planet](https://planet.openstreetmap.org/pbf/planet-261207.osm.pbf).
+Historical map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). The derived databases, indexes and date ledgers are available under the [Open Database Licence 1.0](https://opendatacommons.org/licenses/odbl/1-0/). The source is the [December 7, 2026 planet](https://planet.openstreetmap.org/pbf/planet-261207.osm.pbf).
 
-## Contents
+## Present-day surveys
+
+- `modern-buildings/` contains 466 building packs.
+- `modern-roads/` contains 1,155 street and path packs.
+- `modern-piers/` contains 5 waterfront packs.
+- [Modern sources](sources/modern/) includes the indexes, source records, checksums and attribution for these three separate databases.
+
+## Historical surveys
 
 - `osm-buildings/` contains 2,625 independently downloadable building packs.
 - `osm-roads/` contains 1,164 road and path packs.
