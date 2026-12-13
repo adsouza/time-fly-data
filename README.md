@@ -8,8 +8,8 @@ Dated OpenStreetMap data © [OpenStreetMap contributors](https://www.openstreetm
 
 ## Present-day surveys
 
-- `modern-buildings/` contains 3,431 building packs.
-- `modern-roads/` contains 6,563 street and path packs.
+- `modern-buildings/` contains 3,436 building packs.
+- `modern-roads/` contains 6,565 street and path packs.
 - `modern-piers/` contains 6 waterfront packs.
 - [Modern sources](sources/modern/) includes the indexes, source records, checksums and attribution for these three separate databases.
 
