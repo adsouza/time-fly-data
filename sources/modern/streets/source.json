@@ -1,0 +1,48 @@
+{
+  "layer": "modern-streets",
+  "packs": 6857,
+  "bytes": 27128187,
+  "one_pack_per": "modern-roads/{N}.rds",
+  "counts": {
+    "street_sides": 3069646,
+    "tagged_ways": 4241627,
+    "traffic_signals": 501173,
+    "crossings": 1559954,
+    "bus_stops": 558838
+  },
+  "sources": [
+    {
+      "name": "OpenStreetMap via the Overpass API",
+      "licence": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "fetched": ["2026-12-17", "2026-12-18"],
+      "blocks": 2203,
+      "block": "zoom 11 blocks of the tiles in sources/modern/roads/tiles.json",
+      "ways": "highway ways: sidewalk*, cycleway*, oneway tags",
+      "nodes": [
+        "highway=traffic_signals (without emergency, ramp-meter and level-crossing signals)",
+        "highway=crossing with crossing:markings or crossing=zebra/marked/traffic_signals",
+        "highway=bus_stop, or a bus public_transport=platform, with shelter and bench"
+      ]
+    },
+    {
+      "name": "Overture Maps Foundation transportation segments",
+      "release": "2026-12-16.0",
+      "licence": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors, Overture Maps Foundation",
+      "use": "OSM way ids of pedestrian and living_street segments in the street blocks",
+      "ledger": "overture-pedestrian.jsonl.gz",
+      "ways": 38469
+    },
+    {
+      "name": "Natural Earth 1:10m admin-0 countries",
+      "licence": "public domain",
+      "use": "each furniture row's country street style"
+    }
+  ],
+  "replaces": {
+    "tables": ["data/roads/modern/street-furniture.bin", "data/roads/modern/street-sides.bin"],
+    "bytes": 8218628,
+    "note": "The game shipped these two startup tables; it now streams these area packs near the camera."
+  }
+}
