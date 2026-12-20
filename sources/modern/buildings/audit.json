@@ -20718,17 +20718,73 @@
         "fitted": 5,
         "wings": 18
       }
+    },
+    "historic-delhi-nizamuddin-lodhi": {
+      "first_pack": 3706,
+      "packs": 1,
+      "buildings": 13184,
+      "heights": {
+        "reported": 34,
+        "floors": 872,
+        "ghsl_2018": 12181,
+        "default": 50,
+        "podium": 69,
+        "part_floors": 114
+      },
+      "street_fits": {
+        "large": 39,
+        "conflicts": 15,
+        "fitted": 10,
+        "wings": 35
+      }
+    },
+    "historic-delhi-tughlaqabad": {
+      "first_pack": 3707,
+      "packs": 2,
+      "buildings": 27295,
+      "heights": {
+        "reported": 2,
+        "floors": 88,
+        "ghsl_2018": 27199,
+        "default": 48
+      },
+      "street_fits": {
+        "large": 63,
+        "conflicts": 14,
+        "fitted": 11,
+        "wings": 53
+      }
+    },
+    "historic-delhi-wazirabad": {
+      "first_pack": 3709,
+      "packs": 5,
+      "buildings": 72536,
+      "heights": {
+        "reported": 1,
+        "floors": 416,
+        "ghsl_2018": 72060,
+        "default": 74,
+        "part_height": 28,
+        "part_floors": 52,
+        "podium": 14
+      },
+      "street_fits": {
+        "large": 91,
+        "conflicts": 22,
+        "fitted": 13,
+        "wings": 58
+      }
     }
   },
-  "buildings": 50256710,
-  "records": 51185860,
-  "bytes": 435283823,
+  "buildings": 50369725,
+  "records": 51299162,
+  "bytes": 436217212,
   "street_fits": {
     "minimum_area_m2": 2500,
     "minimum_coverage": 0.6,
-    "large": 295889,
-    "conflicts": 110879,
-    "fitted": 84076,
-    "wings": 393346
+    "large": 296082,
+    "conflicts": 110930,
+    "fitted": 84110,
+    "wings": 393492
   }
 }
