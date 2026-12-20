@@ -376,5 +376,116 @@
         77.232
       ]
     ]
+  },
+  {
+    "id": "lima-callao-airport",
+    "name": "Lima: Callao, Real Felipe Fortress & Jorge Chávez Airport",
+    "center": [
+      -12.045,
+      -77.125
+    ],
+    "half_width_m": 5000,
+    "sites": [
+      [
+        "Fortaleza del Real Felipe",
+        -12.0622,
+        -77.1483
+      ],
+      [
+        "Port of Callao",
+        -12.055,
+        -77.147
+      ],
+      [
+        "Jorge Chávez International Airport",
+        -12.0219,
+        -77.1143
+      ]
+    ]
+  },
+  {
+    "id": "lima-san-juan-lurigancho",
+    "name": "Lima: San Juan de Lurigancho",
+    "center": [
+      -11.995,
+      -76.995
+    ],
+    "half_width_m": 5000,
+    "sites": [
+      [
+        "San Juan de Lurigancho",
+        -11.995,
+        -77.001
+      ]
+    ]
+  },
+  {
+    "id": "lima-cajamarquilla",
+    "name": "Lima: Cajamarquilla",
+    "center": [
+      -11.985,
+      -76.911
+    ],
+    "half_width_m": 5000,
+    "sites": [
+      [
+        "Cajamarquilla",
+        -11.9853,
+        -76.9106
+      ]
+    ]
+  },
+  {
+    "id": "lima-norte-comas",
+    "name": "Lima: Comas & Lima Norte",
+    "center": [
+      -11.945,
+      -77.055
+    ],
+    "half_width_m": 5000,
+    "sites": [
+      [
+        "Comas",
+        -11.933,
+        -77.05
+      ],
+      [
+        "Los Olivos",
+        -11.966,
+        -77.068
+      ]
+    ]
+  },
+  {
+    "id": "lima-sur-ves",
+    "name": "Lima: Villa El Salvador & Lima Sur",
+    "center": [
+      -12.205,
+      -76.945
+    ],
+    "half_width_m": 5000,
+    "sites": [
+      [
+        "Villa El Salvador",
+        -12.212,
+        -76.94
+      ]
+    ]
+  },
+  {
+    "id": "lima-pachacamac",
+    "name": "Lima: Pachacámac Archaeological Sanctuary",
+    "center": [
+      -12.257,
+      -76.901
+    ],
+    "half_width_m": 5000,
+    "sites": [
+      [
+        "Pachacámac Sanctuary",
+        -12.2572,
+        -76.9006
+      ]
+    ]
   }
 ]
