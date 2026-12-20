@@ -20684,17 +20684,51 @@
         "fitted": 3,
         "wings": 14
       }
+    },
+    "historic-beijing-lugou-bridge": {
+      "first_pack": 3703,
+      "packs": 2,
+      "buildings": 32308,
+      "heights": {
+        "reported": 0,
+        "floors": 19,
+        "ghsl_2018": 32394,
+        "default": 22
+      },
+      "street_fits": {
+        "large": 546,
+        "conflicts": 66,
+        "fitted": 49,
+        "wings": 176
+      }
+    },
+    "historic-beijing-ming-tombs": {
+      "first_pack": 3705,
+      "packs": 1,
+      "buildings": 8369,
+      "heights": {
+        "reported": 0,
+        "floors": 0,
+        "ghsl_2018": 8306,
+        "default": 76
+      },
+      "street_fits": {
+        "large": 27,
+        "conflicts": 5,
+        "fitted": 5,
+        "wings": 18
+      }
     }
   },
-  "buildings": 50216033,
-  "records": 51145043,
-  "bytes": 434917275,
+  "buildings": 50256710,
+  "records": 51185860,
+  "bytes": 435283823,
   "street_fits": {
     "minimum_area_m2": 2500,
     "minimum_coverage": 0.6,
-    "large": 295316,
-    "conflicts": 110808,
-    "fitted": 84022,
-    "wings": 393152
+    "large": 295889,
+    "conflicts": 110879,
+    "fitted": 84076,
+    "wings": 393346
   }
 }
