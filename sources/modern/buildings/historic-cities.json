@@ -130,5 +130,23 @@
     "sites": [
       ["Yavuz Sultan Selim Bridge", 41.2028, 29.1117]
     ]
+  },
+  {
+    "id": "beijing-lugou-bridge",
+    "name": "Beijing: Lugou Bridge (Marco Polo Bridge)",
+    "center": [39.8492, 116.2133],
+    "half_width_m": 5000,
+    "sites": [
+      ["Lugou Bridge (Marco Polo Bridge)", 39.8492, 116.2133]
+    ]
+  },
+  {
+    "id": "beijing-ming-tombs",
+    "name": "Beijing: Ming Tombs (Changling)",
+    "center": [40.2923, 116.2248],
+    "half_width_m": 5000,
+    "sites": [
+      ["Ming Tombs (Changling)", 40.2923, 116.2248]
+    ]
   }
 ]
