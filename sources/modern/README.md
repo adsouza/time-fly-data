@@ -24,3 +24,5 @@ Ten rock art surveys ([rock-art.json](buildings/rock-art.json)) come after those
 Six more ([rock-art-2.json](buildings/rock-art-2.json)) follow: Huashan, Cerro Pintado, Cueva Pintada, Bangudae, Cerro Azul and Game Pass Shelter. They hold building packs 3827–3832 and street packs 7057–7059, and every earlier pack is unchanged. Their 167 street tiles were fetched on the same terms, and their street detail packs hold no rows yet.
 
 Nine more ([rock-art-3.json](buildings/rock-art-3.json)) follow those: Bhimbetka, Boqueirão da Pedra Furada, Twyfelfontein, Naquane, Gobustan, Tamgaly, Tsagaan Salaa, Manda Guéli and Uan Muhuggiag. They hold building packs 3833–3841 and street packs 7060–7063, and every earlier pack is unchanged. Their 335 street tiles were fetched on the same terms, and their street detail packs hold no rows yet.
+
+The Cosquer cave's survey ([rock-art-4.json](buildings/rock-art-4.json)) comes after those nine, with building pack 3842, street pack 7064 and 30 street tiles on the same terms. Every earlier pack is unchanged.
