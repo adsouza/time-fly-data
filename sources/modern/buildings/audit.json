@@ -21193,17 +21193,819 @@
         "fitted": 0,
         "wings": 0
       }
+    },
+    "historic-kairouan": {
+      "first_pack": 3778,
+      "packs": 2,
+      "buildings": 21367,
+      "heights": {
+        "reported": 1,
+        "floors": 0,
+        "ghsl_2018": 21669,
+        "default": 44
+      },
+      "street_fits": {
+        "large": 191,
+        "conflicts": 110,
+        "fitted": 88,
+        "wings": 435
+      }
+    },
+    "historic-hoi-an": {
+      "first_pack": 3780,
+      "packs": 4,
+      "buildings": 55093,
+      "heights": {
+        "reported": 12,
+        "floors": 89,
+        "ghsl_2018": 54648,
+        "default": 344
+      },
+      "street_fits": {
+        "large": 19,
+        "conflicts": 0,
+        "fitted": 0,
+        "wings": 0
+      }
+    },
+    "historic-luang-prabang": {
+      "first_pack": 3784,
+      "packs": 2,
+      "buildings": 27523,
+      "heights": {
+        "reported": 5,
+        "floors": 25,
+        "ghsl_2018": 26930,
+        "default": 570
+      },
+      "street_fits": {
+        "large": 16,
+        "conflicts": 3,
+        "fitted": 1,
+        "wings": 8
+      }
+    },
+    "historic-bhaktapur": {
+      "first_pack": 3786,
+      "packs": 5,
+      "buildings": 81651,
+      "heights": {
+        "reported": 20,
+        "floors": 624,
+        "ghsl_2018": 80720,
+        "default": 301,
+        "podium": 3,
+        "part_height": 44
+      },
+      "street_fits": {
+        "large": 18,
+        "conflicts": 5,
+        "fitted": 4,
+        "wings": 21
+      }
+    },
+    "historic-jaisalmer": {
+      "first_pack": 3791,
+      "packs": 1,
+      "buildings": 14140,
+      "heights": {
+        "reported": 0,
+        "floors": 4,
+        "ghsl_2018": 13765,
+        "default": 378
+      },
+      "street_fits": {
+        "large": 19,
+        "conflicts": 4,
+        "fitted": 3,
+        "wings": 10
+      }
+    },
+    "historic-pingyao": {
+      "first_pack": 3792,
+      "packs": 3,
+      "buildings": 33349,
+      "heights": {
+        "reported": 0,
+        "floors": 0,
+        "ghsl_2018": 33272,
+        "default": 84
+      },
+      "street_fits": {
+        "large": 141,
+        "conflicts": 7,
+        "fitted": 4,
+        "wings": 11
+      }
+    },
+    "historic-gyeongju": {
+      "first_pack": 3795,
+      "packs": 1,
+      "buildings": 13067,
+      "heights": {
+        "reported": 2,
+        "floors": 346,
+        "ghsl_2018": 12764,
+        "default": 19
+      },
+      "street_fits": {
+        "large": 90,
+        "conflicts": 24,
+        "fitted": 14,
+        "wings": 78
+      }
+    },
+    "historic-ghadames": {
+      "first_pack": 3796,
+      "packs": 1,
+      "buildings": 3454,
+      "heights": {
+        "reported": 0,
+        "floors": 2,
+        "ghsl_2018": 3406,
+        "default": 54
+      },
+      "street_fits": {
+        "large": 13,
+        "conflicts": 2,
+        "fitted": 2,
+        "wings": 10
+      }
+    },
+    "historic-stone-town": {
+      "first_pack": 3797,
+      "packs": 5,
+      "buildings": 69849,
+      "heights": {
+        "reported": 9,
+        "floors": 4048,
+        "ghsl_2018": 65789,
+        "default": 18,
+        "part_floors": 15,
+        "part_height": 7
+      },
+      "street_fits": {
+        "large": 36,
+        "conflicts": 8,
+        "fitted": 5,
+        "wings": 23
+      }
+    },
+    "historic-harar": {
+      "first_pack": 3802,
+      "packs": 3,
+      "buildings": 43837,
+      "heights": {
+        "reported": 0,
+        "floors": 2,
+        "ghsl_2018": 43771,
+        "default": 64
+      },
+      "street_fits": {
+        "large": 5,
+        "conflicts": 0,
+        "fitted": 0,
+        "wings": 0
+      }
+    },
+    "historic-ilha-mocambique": {
+      "first_pack": 3805,
+      "packs": 1,
+      "buildings": 2619,
+      "heights": {
+        "reported": 0,
+        "floors": 0,
+        "ghsl_2018": 2609,
+        "default": 13
+      },
+      "street_fits": {
+        "large": 3,
+        "conflicts": 1,
+        "fitted": 1,
+        "wings": 4
+      }
+    },
+    "historic-saint-louis-senegal": {
+      "first_pack": 3806,
+      "packs": 2,
+      "buildings": 27968,
+      "heights": {
+        "reported": 2,
+        "floors": 4092,
+        "ghsl_2018": 23819,
+        "default": 59
+      },
+      "street_fits": {
+        "large": 3,
+        "conflicts": 2,
+        "fitted": 1,
+        "wings": 5
+      }
+    },
+    "historic-ollantaytambo": {
+      "first_pack": 3808,
+      "packs": 1,
+      "buildings": 2831,
+      "heights": {
+        "reported": 0,
+        "floors": 0,
+        "ghsl_2018": 2723,
+        "default": 112
+      },
+      "street_fits": {
+        "large": 2,
+        "conflicts": 1,
+        "fitted": 1,
+        "wings": 5
+      }
+    },
+    "historic-fes-el-bali": {
+      "first_pack": 3809,
+      "packs": 2,
+      "buildings": 19532,
+      "heights": {
+        "reported": 1,
+        "floors": 53,
+        "ghsl_2018": 18503,
+        "default": 1226,
+        "podium": 1,
+        "part_floors": 2
+      },
+      "street_fits": {
+        "large": 233,
+        "conflicts": 109,
+        "fitted": 87,
+        "wings": 339
+      }
+    },
+    "historic-lamu": {
+      "first_pack": 3811,
+      "packs": 1,
+      "buildings": 5246,
+      "heights": {
+        "reported": 0,
+        "floors": 2,
+        "ghsl_2018": 5156,
+        "default": 88
+      },
+      "street_fits": {
+        "large": 0,
+        "conflicts": 0,
+        "fitted": 0,
+        "wings": 0
+      }
+    },
+    "historic-taos-pueblo": {
+      "first_pack": 3812,
+      "packs": 1,
+      "buildings": 4301,
+      "heights": {
+        "reported": 3053,
+        "floors": 6,
+        "ghsl_2018": 1247,
+        "default": 3
+      },
+      "street_fits": {
+        "large": 12,
+        "conflicts": 2,
+        "fitted": 2,
+        "wings": 10
+      }
+    },
+    "historic-acoma-pueblo": {
+      "first_pack": 3813,
+      "packs": 1,
+      "buildings": 108,
+      "heights": {
+        "reported": 7,
+        "floors": 1,
+        "ghsl_2018": 96,
+        "default": 4
+      },
+      "street_fits": {
+        "large": 2,
+        "conflicts": 0,
+        "fitted": 0,
+        "wings": 0
+      }
+    },
+    "historic-uxmal": {
+      "first_pack": 3814,
+      "packs": 1,
+      "buildings": 175,
+      "heights": {
+        "reported": 0,
+        "floors": 0,
+        "ghsl_2018": 153,
+        "default": 22
+      },
+      "street_fits": {
+        "large": 6,
+        "conflicts": 0,
+        "fitted": 0,
+        "wings": 0
+      }
+    },
+    "model-djinguereber": {
+      "first_pack": 3815,
+      "packs": 1,
+      "buildings": 12397,
+      "heights": {
+        "reported": 0,
+        "floors": 0,
+        "ghsl_2018": 12315,
+        "default": 83
+      },
+      "street_fits": {
+        "large": 12,
+        "conflicts": 2,
+        "fitted": 2,
+        "wings": 3
+      }
+    },
+    "model-kilwa-great-mosque": {
+      "first_pack": 3816,
+      "packs": 1,
+      "buildings": 4008,
+      "heights": {
+        "reported": 0,
+        "floors": 0,
+        "ghsl_2018": 4004,
+        "default": 4
+      },
+      "street_fits": {
+        "large": 2,
+        "conflicts": 0,
+        "fitted": 0,
+        "wings": 0
+      }
+    },
+    "model-mayapan": {
+      "first_pack": 3817,
+      "packs": 1,
+      "buildings": 1257,
+      "heights": {
+        "reported": 0,
+        "floors": 0,
+        "ghsl_2018": 1242,
+        "default": 15
+      },
+      "street_fits": {
+        "large": 0,
+        "conflicts": 0,
+        "fitted": 0,
+        "wings": 0
+      }
+    },
+    "model-dabous-giraffes": {
+      "first_pack": 3818,
+      "packs": 0,
+      "buildings": 0,
+      "heights": {},
+      "street_fits": {
+        "large": 0,
+        "conflicts": 0,
+        "fitted": 0,
+        "wings": 0
+      }
+    },
+    "model-cueva-de-las-manos": {
+      "first_pack": 3818,
+      "packs": 1,
+      "buildings": 15,
+      "heights": {
+        "reported": 0,
+        "floors": 0,
+        "ghsl_2018": 2,
+        "default": 13
+      },
+      "street_fits": {
+        "large": 0,
+        "conflicts": 0,
+        "fitted": 0,
+        "wings": 0
+      }
+    },
+    "model-fariseu-aurochs": {
+      "first_pack": 3819,
+      "packs": 1,
+      "buildings": 2743,
+      "heights": {
+        "reported": 0,
+        "floors": 4,
+        "ghsl_2018": 2606,
+        "default": 136
+      },
+      "street_fits": {
+        "large": 7,
+        "conflicts": 2,
+        "fitted": 1,
+        "wings": 4
+      }
+    },
+    "model-qurta-aurochs": {
+      "first_pack": 3820,
+      "packs": 1,
+      "buildings": 5036,
+      "heights": {
+        "reported": 0,
+        "floors": 0,
+        "ghsl_2018": 4982,
+        "default": 54
+      },
+      "street_fits": {
+        "large": 0,
+        "conflicts": 0,
+        "fitted": 0,
+        "wings": 0
+      }
+    },
+    "model-jebel-misma-camels": {
+      "first_pack": 3821,
+      "packs": 1,
+      "buildings": 78,
+      "heights": {
+        "reported": 0,
+        "floors": 0,
+        "ghsl_2018": 56,
+        "default": 22
+      },
+      "street_fits": {
+        "large": 0,
+        "conflicts": 0,
+        "fitted": 0,
+        "wings": 0
+      }
+    },
+    "model-sefar-great-god": {
+      "first_pack": 3822,
+      "packs": 1,
+      "buildings": 8,
+      "heights": {
+        "reported": 0,
+        "floors": 0,
+        "ghsl_2018": 0,
+        "default": 8
+      },
+      "street_fits": {
+        "large": 0,
+        "conflicts": 0,
+        "fitted": 0,
+        "wings": 0
+      }
+    },
+    "model-laas-geel": {
+      "first_pack": 3823,
+      "packs": 1,
+      "buildings": 95,
+      "heights": {
+        "reported": 0,
+        "floors": 0,
+        "ghsl_2018": 93,
+        "default": 2
+      },
+      "street_fits": {
+        "large": 0,
+        "conflicts": 0,
+        "fitted": 0,
+        "wings": 0
+      }
+    },
+    "model-fate-bell-shelter": {
+      "first_pack": 3824,
+      "packs": 1,
+      "buildings": 45,
+      "heights": {
+        "reported": 2,
+        "floors": 0,
+        "ghsl_2018": 39,
+        "default": 4
+      },
+      "street_fits": {
+        "large": 0,
+        "conflicts": 0,
+        "fitted": 0,
+        "wings": 0
+      }
+    },
+    "model-vitlycke-carvings": {
+      "first_pack": 3825,
+      "packs": 1,
+      "buildings": 3193,
+      "heights": {
+        "reported": 0,
+        "floors": 84,
+        "ghsl_2018": 2823,
+        "default": 303,
+        "part_floors": 9,
+        "part_height": 18
+      },
+      "street_fits": {
+        "large": 11,
+        "conflicts": 6,
+        "fitted": 5,
+        "wings": 25
+      }
+    },
+    "model-lascaux": {
+      "first_pack": 3826,
+      "packs": 1,
+      "buildings": 5980,
+      "heights": {
+        "reported": 963,
+        "floors": 9,
+        "ghsl_2018": 4929,
+        "default": 79
+      },
+      "street_fits": {
+        "large": 9,
+        "conflicts": 0,
+        "fitted": 0,
+        "wings": 0
+      }
+    },
+    "model-huashan": {
+      "first_pack": 3827,
+      "packs": 1,
+      "buildings": 333,
+      "heights": {
+        "reported": 0,
+        "floors": 0,
+        "ghsl_2018": 317,
+        "default": 16
+      },
+      "street_fits": {
+        "large": 1,
+        "conflicts": 0,
+        "fitted": 0,
+        "wings": 0
+      }
+    },
+    "model-cerro-pintado": {
+      "first_pack": 3828,
+      "packs": 1,
+      "buildings": 966,
+      "heights": {
+        "reported": 0,
+        "floors": 0,
+        "ghsl_2018": 692,
+        "default": 274
+      },
+      "street_fits": {
+        "large": 0,
+        "conflicts": 0,
+        "fitted": 0,
+        "wings": 0
+      }
+    },
+    "model-cueva-pintada": {
+      "first_pack": 3829,
+      "packs": 1,
+      "buildings": 40,
+      "heights": {
+        "reported": 0,
+        "floors": 0,
+        "ghsl_2018": 37,
+        "default": 3
+      },
+      "street_fits": {
+        "large": 0,
+        "conflicts": 0,
+        "fitted": 0,
+        "wings": 0
+      }
+    },
+    "model-bangudae": {
+      "first_pack": 3830,
+      "packs": 1,
+      "buildings": 2361,
+      "heights": {
+        "reported": 0,
+        "floors": 64,
+        "ghsl_2018": 2307,
+        "default": 4
+      },
+      "street_fits": {
+        "large": 38,
+        "conflicts": 4,
+        "fitted": 4,
+        "wings": 18
+      }
+    },
+    "model-cerro-azul-lindosa": {
+      "first_pack": 3831,
+      "packs": 1,
+      "buildings": 192,
+      "heights": {
+        "reported": 0,
+        "floors": 0,
+        "ghsl_2018": 114,
+        "default": 78
+      },
+      "street_fits": {
+        "large": 0,
+        "conflicts": 0,
+        "fitted": 0,
+        "wings": 0
+      }
+    },
+    "model-game-pass-shelter": {
+      "first_pack": 3832,
+      "packs": 1,
+      "buildings": 463,
+      "heights": {
+        "reported": 0,
+        "floors": 0,
+        "ghsl_2018": 456,
+        "default": 7
+      },
+      "street_fits": {
+        "large": 0,
+        "conflicts": 0,
+        "fitted": 0,
+        "wings": 0
+      }
+    },
+    "model-bhimbetka": {
+      "first_pack": 3833,
+      "packs": 1,
+      "buildings": 2203,
+      "heights": {
+        "reported": 0,
+        "floors": 0,
+        "ghsl_2018": 2072,
+        "default": 131
+      },
+      "street_fits": {
+        "large": 12,
+        "conflicts": 0,
+        "fitted": 0,
+        "wings": 0
+      }
+    },
+    "model-boqueirao-da-pedra-furada": {
+      "first_pack": 3834,
+      "packs": 1,
+      "buildings": 238,
+      "heights": {
+        "reported": 5,
+        "floors": 0,
+        "ghsl_2018": 215,
+        "default": 22
+      },
+      "street_fits": {
+        "large": 1,
+        "conflicts": 1,
+        "fitted": 1,
+        "wings": 5
+      }
+    },
+    "model-twyfelfontein": {
+      "first_pack": 3835,
+      "packs": 1,
+      "buildings": 49,
+      "heights": {
+        "reported": 0,
+        "floors": 0,
+        "ghsl_2018": 22,
+        "default": 27
+      },
+      "street_fits": {
+        "large": 0,
+        "conflicts": 0,
+        "fitted": 0,
+        "wings": 0
+      }
+    },
+    "model-naquane": {
+      "first_pack": 3836,
+      "packs": 1,
+      "buildings": 6176,
+      "heights": {
+        "reported": 2583,
+        "floors": 7,
+        "ghsl_2018": 3312,
+        "default": 282
+      },
+      "street_fits": {
+        "large": 22,
+        "conflicts": 2,
+        "fitted": 2,
+        "wings": 10
+      }
+    },
+    "model-gobustan-petroglyphs": {
+      "first_pack": 3837,
+      "packs": 1,
+      "buildings": 3470,
+      "heights": {
+        "reported": 0,
+        "floors": 149,
+        "ghsl_2018": 3291,
+        "default": 32
+      },
+      "street_fits": {
+        "large": 5,
+        "conflicts": 2,
+        "fitted": 1,
+        "wings": 3
+      }
+    },
+    "model-tamgaly": {
+      "first_pack": 3838,
+      "packs": 1,
+      "buildings": 91,
+      "heights": {
+        "reported": 0,
+        "floors": 0,
+        "ghsl_2018": 91,
+        "default": 0
+      },
+      "street_fits": {
+        "large": 2,
+        "conflicts": 0,
+        "fitted": 0,
+        "wings": 0
+      }
+    },
+    "model-tsagaan-salaa": {
+      "first_pack": 3839,
+      "packs": 1,
+      "buildings": 11,
+      "heights": {
+        "reported": 0,
+        "floors": 0,
+        "ghsl_2018": 10,
+        "default": 1
+      },
+      "street_fits": {
+        "large": 0,
+        "conflicts": 0,
+        "fitted": 0,
+        "wings": 0
+      }
+    },
+    "model-manda-gueli": {
+      "first_pack": 3840,
+      "packs": 1,
+      "buildings": 9,
+      "heights": {
+        "reported": 0,
+        "floors": 0,
+        "ghsl_2018": 1,
+        "default": 8
+      },
+      "street_fits": {
+        "large": 0,
+        "conflicts": 0,
+        "fitted": 0,
+        "wings": 0
+      }
+    },
+    "model-uan-muhuggiag": {
+      "first_pack": 3841,
+      "packs": 1,
+      "buildings": 15,
+      "heights": {
+        "reported": 0,
+        "floors": 0,
+        "ghsl_2018": 0,
+        "default": 15
+      },
+      "street_fits": {
+        "large": 0,
+        "conflicts": 0,
+        "fitted": 0,
+        "wings": 0
+      }
+    },
+    "model-cosquer": {
+      "first_pack": 3842,
+      "packs": 1,
+      "buildings": 206,
+      "heights": {
+        "reported": 55,
+        "floors": 0,
+        "ghsl_2018": 148,
+        "default": 3
+      },
+      "street_fits": {
+        "large": 0,
+        "conflicts": 0,
+        "fitted": 0,
+        "wings": 0
+      }
     }
   },
-  "buildings": 51185221,
-  "records": 52116812,
-  "bytes": 443137009,
+  "buildings": 51663009,
+  "records": 52595487,
+  "bytes": 447154713,
   "street_fits": {
     "minimum_area_m2": 2500,
     "minimum_coverage": 0.6,
-    "large": 301305,
-    "conflicts": 111690,
-    "fitted": 84660,
-    "wings": 395892
+    "large": 302236,
+    "conflicts": 111987,
+    "fitted": 84889,
+    "wings": 396919
   }
 }
