@@ -68,3 +68,5 @@ Building packs 4009–4020 and street packs 7264–7270 hold ten windows round W
 Building packs 4021–4042 and street packs 7271–7285 hold ten windows round World Heritage sites on the Indus and in Gujarat (`buildings/heritage-13.json`): Moenjodaro, Dholavira, Taxila, Takht-i-Bahi, Makli, Lahore, Rohtas, Champaner, Ahmedabad and Patan. Small buildings with no known height take one storey there.
 
 Building packs 4043–4058 and street packs 7286–7296 hold ten windows round World Heritage sites in India, Nepal and Bangladesh (`buildings/heritage-14.json`): Sanchi, Bodh Gaya, Sarnath, Nalanda, Ajanta, Lumbini, Paharpur, Charaideo, Santiniketan and Bagerhat. Small buildings with no known height take one storey there.
+
+Building packs 4059–4070 and street packs 7297–7307 hold nine windows round World Heritage sites in India (`buildings/heritage-15.json`): Khajuraho, Hampi, Thanjavur, Mahabalipuram, Pattadakal, Elephanta, Somanathapura, Ramappa and Old Goa. Small buildings with no known height take one storey there.
