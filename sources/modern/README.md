@@ -64,3 +64,5 @@ Building packs 3985–3997 and street packs 7243–7252 hold nine windows round 
 Building packs 3998–4008 and street packs 7253–7263 hold ten windows round World Heritage sites in Mexico (`buildings/heritage-11.json`): El Tajín, Xochicalco, Paquimé, Mitla, Yagul, the Tembleque aqueduct, the Purrón Dam, Guadalajara, Tacubaya and Tequila. Small buildings with no known height take one storey there.
 
 Building packs 4009–4020 and street packs 7264–7270 hold ten windows round World Heritage sites in the Andes (`buildings/heritage-12.json`): Chavín, Chankillo, San Agustín, Tierradentro, Samaipata, Arica, Gran Pajatén, Tilcara, a grove of puyas in Huascarán and Pusharo. Small buildings with no known height take one storey there.
+
+Building packs 4021–4042 and street packs 7271–7285 hold ten windows round World Heritage sites on the Indus and in Gujarat (`buildings/heritage-13.json`): Moenjodaro, Dholavira, Taxila, Takht-i-Bahi, Makli, Lahore, Rohtas, Champaner, Ahmedabad and Patan. Small buildings with no known height take one storey there.
