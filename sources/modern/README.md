@@ -56,3 +56,5 @@ The seventh group's surveys ([heritage-07.json](buildings/heritage-07.json)) hav
 The window round the Blue Lagoon ([heritage-07b.json](buildings/heritage-07b.json), named for its place in the baking order) is 10 km × 10 km and takes in the lagoon, the Svartsengi power plant and the town of Grindavík in Iceland. It holds building pack 3960, street pack 7203 and 110 street tiles on the same terms as the first group's. Every earlier pack is unchanged.
 
 Building packs 3961–3969 and street packs 7204–7217 hold eight windows round Roman, Etruscan and older sites in Italy (`buildings/heritage-08.json`): Hadrian's Villa, the Villa Romana del Casale, Cerveteri, Aquileia, Ravenna, Barumini, Montessu and Benevento. Small buildings with no known height take one storey there.
+
+Building packs 3970–3984 and street packs 7218–7242 hold twelve windows round Roman, Thracian and older sites from Spain to the Crimea (`buildings/heritage-09.json`): Orange, Nîmes, Split, Gamzigrad, Pécs, Butrint, Chersonese, Las Médulas, Sarmizegetusa Regia, Kazanlak, Sveshtari and Madara. Small buildings with no known height take one storey there.
