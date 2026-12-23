@@ -78,3 +78,5 @@ Building packs 4082–4095 and street packs 7319–7326 hold eight windows round
 Building packs 4096–4108 and street packs 7327–7334 hold nine windows round World Heritage sites in Cambodia, Laos, Vietnam and Thailand (`buildings/heritage-18.json`): Preah Vihear, Sambor Prei Kuk, Koh Ker, Vat Phou, My Son, Si Thep, Phu Phrabat, the Plain of Jars and Choeung Ek. Small buildings with no known height take one storey there.
 
 Building packs 4109–4125 and street packs 7335–7349 hold nine windows round World Heritage sites in Thailand and Vietnam (`buildings/heritage-19.json`): Ayutthaya, Sukhothai, Nakhon Si Thammarat, Ban Chiang, the Citadel of the Hồ, Trang An, Yên Tử, Hạ Long Bay and Hang Sơn Đoòng. Small buildings with no known height take one storey there.
+
+Building packs 4126–4147 and street packs 7350–7371 hold nine windows round World Heritage sites in Indonesia, Malaysia and the Philippines (`buildings/heritage-20.json`): Taman Ayun, Sawahlunto, Sangiran, Melaka, George Town, Lenggong, Niah, Kepong and Vigan. Small buildings with no known height take one storey there.
