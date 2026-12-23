@@ -74,3 +74,5 @@ Building packs 4059–4070 and street packs 7297–7307 hold nine windows round 
 Building packs 4071–4081 and street packs 7308–7318 hold eight windows round World Heritage sites in India (`buildings/heritage-16.json`): Fatehpur Sikri, Jaipur, Sindhudurg, Batasia, Kanoh, Keoladeo, Kaziranga and Mathanguri. Small buildings with no known height take one storey there.
 
 Building packs 4082–4095 and street packs 7319–7326 hold eight windows round World Heritage sites in Sri Lanka and Burma (`buildings/heritage-17.json`): Anuradhapura, Polonnaruwa, Dambulla, Kandy, Galle, Sri Ksetra, Adam's Peak and Sinharaja. Small buildings with no known height take one storey there.
+
+Building packs 4096–4108 and street packs 7327–7334 hold nine windows round World Heritage sites in Cambodia, Laos, Vietnam and Thailand (`buildings/heritage-18.json`): Preah Vihear, Sambor Prei Kuk, Koh Ker, Vat Phou, My Son, Si Thep, Phu Phrabat, the Plain of Jars and Choeung Ek. Small buildings with no known height take one storey there.
