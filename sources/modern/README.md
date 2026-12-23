@@ -106,3 +106,5 @@ Building packs 4300–4313 and street packs 7547–7564 hold eleven windows roun
 Building packs 4314–4328 and street packs 7565–7589 hold nine windows round World Heritage towns of the Maghreb (`buildings/heritage-33.json`): Aït Benhaddou, Meknes, Rabat, Essaouira, Tétouan, El Jadida, Algiers, Ghardaïa and the Qal'a of the Beni Hammad. The Zaytuna mosque, Sidi Bou Saïd and Sousse's ribat lie in the older windows of Tunis, Carthage and Sousse's stadium. Small buildings with no known height take one storey there.
 
 Building packs 4329–4340 and street packs 7590–7607 hold twelve windows round World Heritage sites of Ottoman towns and the Balkans (`buildings/heritage-34.json`): Bursa, Safranbolu, Beyşehir, Višegrad, Berat, Gjirokastër, Ohrid, Stolac, Kotor, Sopoćani, Studenica and Gračanica. Small buildings with no known height take one storey there.
+
+Building packs 4341–4352 and street packs 7608–7619 hold nine windows round World Heritage sites of the Caucasus (`buildings/heritage-35.json`): Mtskheta, Gelati, Ushguli, Haghpat, Geghard, Etchmiadzin, Sheki, Khinalig and Derbent. Small buildings with no known height take one storey there.
