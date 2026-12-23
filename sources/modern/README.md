@@ -90,3 +90,5 @@ Building packs 4170–4180 and street packs 7383–7392 hold eight windows round
 Building packs 4181–4192 and street packs 7393–7403 hold nine windows round World Heritage sites in southern China (`buildings/heritage-24.json`): Lijiang, Tianluokeng, Kaiping, Hongcun, Kulangsu, Tangya, Jingdezhen, Duoyishu and Wengji. Small buildings with no known height take one storey there.
 
 Building packs 4193–4203 and street packs 7404–7423 hold eight windows round World Heritage sites in Korea (`buildings/heritage-25.json`): Namhansanseong, Mireuksa, Donggureung, Haeinsa, Beopjusa, Hahoe with Byeongsan, Ganghwa and Goryeong. Small buildings with no known height take one storey there.
+
+Building packs 4204–4207 and street packs 7424–7427 hold seven windows round World Heritage sites in northern Korea and Mongolia (`buildings/heritage-26.json`): the tomb of King Tongmyong, Kaesong, the Kuryong Falls, Erdene Zuu, Uushigiin Ovor, the Threshold Pass and Gol Mod. The last three have no buildings, so they have no building pack. Small buildings with no known height take one storey there.
