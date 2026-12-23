@@ -9,4 +9,8 @@ Geometry, historical names and metadata courtesy of [OpenHistoricalMap contribut
 | `historical-roads/` | 3,540 road and path packs | [Roads](roads/) | [Road import](https://github.com/adsouza/time-fly/tree/5dba9b3d01a35ac731b60fac3659eb9342b288ba/data/roads/historical) |
 | `ohm-political/` | 446 caption tiles and the globe overview | [Political geography](political/) | [Political map import](https://github.com/adsouza/time-fly/tree/5dba9b3d01a35ac731b60fac3659eb9342b288ba/data/culture/political) |
 
+## Today's districts
+
+`today-districts/` holds 347 packs of present-day districts, and the states and provinces above them, for the caption lines whose place has no local division in OpenHistoricalMap. Pack N is the Nth 10° cell of the [index](districts/index.json); the [audit](districts/audit.json) counts the divisions. This is a separate derived database under the [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), from the [Overture Maps Foundation divisions theme](https://docs.overturemaps.org/attribution/#divisions), release 2026-12-16.0: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL 1.0), [geoBoundaries](https://www.geoboundaries.org/) and Esri Community Maps contributors (both [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The bake keeps English or Latin names, simplifies borders by about 500 m and cuts the polygons by cell.
+
 The [pack manifest](packs.json) lists byte lengths and SHA-256 digests relative to the repository root. The three [polygon source files](political-inputs.json) under `political/` are used to bake and test the political map. The game needs only the rendered survey packs.
