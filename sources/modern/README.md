@@ -108,3 +108,5 @@ Building packs 4314–4328 and street packs 7565–7589 hold nine windows round 
 Building packs 4329–4340 and street packs 7590–7607 hold twelve windows round World Heritage sites of Ottoman towns and the Balkans (`buildings/heritage-34.json`): Bursa, Safranbolu, Beyşehir, Višegrad, Berat, Gjirokastër, Ohrid, Stolac, Kotor, Sopoćani, Studenica and Gračanica. Small buildings with no known height take one storey there.
 
 Building packs 4341–4352 and street packs 7608–7619 hold nine windows round World Heritage sites of the Caucasus (`buildings/heritage-35.json`): Mtskheta, Gelati, Ushguli, Haghpat, Geghard, Etchmiadzin, Sheki, Khinalig and Derbent. Small buildings with no known height take one storey there.
+
+Building packs 4353–4368 and street packs 7620–7629 hold eleven windows round World Heritage sites of West Africa's earth builders (`buildings/heritage-36.json`): Gao, Agadez, Kong, Teli, Tiébélé, Loropéni, Kaya, Ejisu, Abomey, Koutammakou and Chinguetti. Small buildings with no known height take one storey there.
