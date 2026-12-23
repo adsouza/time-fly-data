@@ -88,3 +88,5 @@ Building packs 4158–4169 and street packs 7375–7382 hold eleven windows roun
 Building packs 4170–4180 and street packs 7383–7392 hold eight windows round World Heritage sites in China (`buildings/heritage-23.json`): Chengde, Yinxu, Liangzhu, Xanadu, the Western Xia tombs, Ji'an, Zhoukoudian and Hangzhou's West Lake. Small buildings with no known height take one storey there.
 
 Building packs 4181–4192 and street packs 7393–7403 hold nine windows round World Heritage sites in southern China (`buildings/heritage-24.json`): Lijiang, Tianluokeng, Kaiping, Hongcun, Kulangsu, Tangya, Jingdezhen, Duoyishu and Wengji. Small buildings with no known height take one storey there.
+
+Building packs 4193–4203 and street packs 7404–7423 hold eight windows round World Heritage sites in Korea (`buildings/heritage-25.json`): Namhansanseong, Mireuksa, Donggureung, Haeinsa, Beopjusa, Hahoe with Byeongsan, Ganghwa and Goryeong. Small buildings with no known height take one storey there.
