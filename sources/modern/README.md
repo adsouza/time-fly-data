@@ -58,3 +58,5 @@ The window round the Blue Lagoon ([heritage-07b.json](buildings/heritage-07b.jso
 Building packs 3961–3969 and street packs 7204–7217 hold eight windows round Roman, Etruscan and older sites in Italy (`buildings/heritage-08.json`): Hadrian's Villa, the Villa Romana del Casale, Cerveteri, Aquileia, Ravenna, Barumini, Montessu and Benevento. Small buildings with no known height take one storey there.
 
 Building packs 3970–3984 and street packs 7218–7242 hold twelve windows round Roman, Thracian and older sites from Spain to the Crimea (`buildings/heritage-09.json`): Orange, Nîmes, Split, Gamzigrad, Pécs, Butrint, Chersonese, Las Médulas, Sarmizegetusa Regia, Kazanlak, Sveshtari and Madara. Small buildings with no known height take one storey there.
+
+Building packs 3985–3997 and street packs 7243–7252 hold nine windows round Maya and colonial sites from Mexico to Costa Rica (`buildings/heritage-10.json`): Copán, Quiriguá, Calakmul, Tak'alik Ab'aj, Joya de Cerén, Finca 6, Antigua Guatemala, León Viejo and León. Small buildings with no known height take one storey there.
