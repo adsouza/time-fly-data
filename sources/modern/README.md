@@ -82,3 +82,5 @@ Building packs 4109–4125 and street packs 7335–7349 hold nine windows round 
 Building packs 4126–4147 and street packs 7350–7371 hold nine windows round World Heritage sites in Indonesia, Malaysia and the Philippines (`buildings/heritage-20.json`): Taman Ayun, Sawahlunto, Sangiran, Melaka, George Town, Lenggong, Niah, Kepong and Vigan. Small buildings with no known height take one storey there.
 
 Building packs 4148–4157 and street packs 7372–7374 hold ten windows round World Heritage sites in India, Nepal, Thailand, Indonesia and the Philippines (`buildings/heritage-21.json`): Haew Narok, Pala-U, Kaas, Kasara, Shangarh, Huai Kha Khaeng, Tapan, the Carstensz Glacier, Mount Hamiguitan and Rinca. Small buildings with no known height take one storey there.
+
+Building packs 4158–4169 and street packs 7375–7382 hold eleven windows round World Heritage sites in China (`buildings/heritage-22.json`): Mogao, Longmen, Yungang, Baodingshan, Tayuan and Foguang on Mount Wutai, Wudang, Mount Tai, Mount Song, Gaocheng and Dujiangyan. Small buildings with no known height take one storey there.
