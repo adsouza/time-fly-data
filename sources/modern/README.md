@@ -62,3 +62,5 @@ Building packs 3970–3984 and street packs 7218–7242 hold twelve windows roun
 Building packs 3985–3997 and street packs 7243–7252 hold nine windows round Maya and colonial sites from Mexico to Costa Rica (`buildings/heritage-10.json`): Copán, Quiriguá, Calakmul, Tak'alik Ab'aj, Joya de Cerén, Finca 6, Antigua Guatemala, León Viejo and León. Small buildings with no known height take one storey there.
 
 Building packs 3998–4008 and street packs 7253–7263 hold ten windows round World Heritage sites in Mexico (`buildings/heritage-11.json`): El Tajín, Xochicalco, Paquimé, Mitla, Yagul, the Tembleque aqueduct, the Purrón Dam, Guadalajara, Tacubaya and Tequila. Small buildings with no known height take one storey there.
+
+Building packs 4009–4020 and street packs 7264–7270 hold ten windows round World Heritage sites in the Andes (`buildings/heritage-12.json`): Chavín, Chankillo, San Agustín, Tierradentro, Samaipata, Arica, Gran Pajatén, Tilcara, a grove of puyas in Huascarán and Pusharo. Small buildings with no known height take one storey there.
