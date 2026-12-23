@@ -96,3 +96,5 @@ Building packs 4208–4230 and street packs 7428–7464 hold nine windows round 
 Building packs 4231–4248 and street packs 7465–7483 hold seven windows round World Heritage sites in Japan (`buildings/heritage-28.json`): Hiroshima, Shirakawa-gō, Tomioka, Nagasaki, Iwami Ginzan, Sado and Hashima. Small buildings with no known height take one storey there.
 
 Building packs 4249–4264 and street packs 7484–7509 hold twelve windows round World Heritage sites in Iran (`buildings/heritage-29.json`): Soltaniyeh, Ardabil, Tabriz, Gonbad-e Qabus, the Golestan Palace, Saint Thaddeus, Deyr-e Gachin, Maymand, Gonabad, Alamut, Uraman Takht and Veresk. Maymand has no mapped buildings. Small buildings with no known height take one storey there.
+
+Building packs 4265–4282 and street packs 7510–7529 hold thirteen windows round World Heritage sites of the Silk Road's oases (`buildings/heritage-30.json`): Bukhara, Shakhrisyabz, Merv, Kunya-Urgench, Old Nisa, Turkistan, Rabat-i Malik, Sarazm, Hulbuk, the minaret of Jam, Osh, Shakpak-Ata and the Chorsu bazaar in Tashkent. Small buildings with no known height take one storey there.
