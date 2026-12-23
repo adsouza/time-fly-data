@@ -16,7 +16,7 @@ Dated OpenStreetMap data © [OpenStreetMap contributors](https://www.openstreetm
 
 ## OpenHistoricalMap surveys
 
-The [OpenHistoricalMap inventory and credits](sources/historical/) cover buildings, industrial sites, roads and political geography. Feature-specific terms apply. The game pins these files separately from the dated OpenStreetMap surveys.
+The [OpenHistoricalMap inventory and credits](sources/historical/) cover buildings, industrial sites, roads and political geography. Feature-specific terms apply. The game pins these files separately from the dated OpenStreetMap surveys. [Today's districts](sources/historical/README.md#todays-districts), from Overture Maps, are pinned with them.
 
 ## Visual references
 
