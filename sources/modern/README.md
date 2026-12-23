@@ -100,3 +100,5 @@ Building packs 4249–4264 and street packs 7484–7509 hold twelve windows roun
 Building packs 4265–4282 and street packs 7510–7529 hold thirteen windows round World Heritage sites of the Silk Road's oases (`buildings/heritage-30.json`): Bukhara, Shakhrisyabz, Merv, Kunya-Urgench, Old Nisa, Turkistan, Rabat-i Malik, Sarazm, Hulbuk, the minaret of Jam, Osh, Shakpak-Ata and the Chorsu bazaar in Tashkent. Small buildings with no known height take one storey there.
 
 Building packs 4283–4299 and street packs 7530–7546 hold eleven windows round World Heritage sites of old Arabia (`buildings/heritage-31.json`): Sana'a, Shibam, Zabid, Marib, old Jeddah, At-Turaif, Hegra, Qaryat al-Faw, Hofuf, Jubbah and Hima. Hima has no mapped buildings. Small buildings with no known height take one storey there.
+
+Building packs 4300–4313 and street packs 7547–7564 hold eleven windows round World Heritage sites of the Gulf and Oman (`buildings/heritage-32.json`): Bahla, Al-Ayn, Khor Rori, Falaj Daris, Qalhat, Qal'at al-Bahrain, A'ali, Al Zubarah, Hili, Jebel Faya and Wadi Wurayah. Bu Mahir Fort lies in Manama's window. Small buildings with no known height take one storey there.
