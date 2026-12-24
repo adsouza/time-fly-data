@@ -126,3 +126,5 @@ Building packs 4423–4445 and street packs 8447–8476 hold ten windows round t
 Building packs 4446–4468 and street packs 8477–8501 hold nine windows round towns and palaces of France (`buildings/heritage-42.json`): Fontainebleau, Nancy, Provins, Le Havre, Bordeaux, Saint-Émilion, the Clos de Vougeot, Arc-et-Senans and the Fonserannes locks near Béziers. Small buildings with no known height take one storey there.
 
 Building packs 4469–4479 and street packs 8502–8517 hold eight windows round forts and memorials of France (`buildings/heritage-43.json`): Neuf-Brisach, Quéribus, Arromanches, Thiepval, Cordouan, Loos-en-Gohelle, La Couvertoirade and the Chauvet cave. Small buildings with no known height take one storey there.
+
+Building packs 4300 (Bahla) and 4302 (Khor Rori) were baked again on 24 December 2026 with reviewed heights for nine buildings no map measures: Bahla's old Friday mosque and the visitors' buildings at Sumhuram, all of one storey.
