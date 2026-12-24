@@ -116,3 +116,5 @@ Building packs 4369–4385 and street packs 7630–7637 hold eleven windows roun
 Building packs 4386–4398 and street packs 7638–7644 hold ten windows round World Heritage sites of Ethiopia and the Horn (`buildings/heritage-38.json`): Aksum, Tiya, Wonago, Gamole, Melka Kunture, Hadar, Kibish, Asmara, the Jinbar Falls and Fincha Habera. Small buildings with no known height take one storey there.
 
 Building packs 4399–4412 and street packs 7645–7653 hold seven windows round World Heritage sites of East Africa and the Indian Ocean (`buildings/heritage-39.json`): Kinondo, Thimlich Ohinga, Gisozi in Kigali, Kolo, Moroni, Ambohimanga and Le Morne. Small buildings with no known height take one storey there.
+
+Building packs 4413–4422 and street packs 7654–7659 hold ten windows round World Heritage sites of Southern Africa (`buildings/heritage-40.json`): Mapungubwe, Khami, Maleme, Tsodilo, Chongoni, Mbanza Kongo, Sterkfontein, Sibudu, Kuboes in the Richtersveld and Twee Rivieren. Small buildings with no known height take one storey there.
