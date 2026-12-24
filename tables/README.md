@@ -1,6 +1,6 @@
 # World tables
 
-[Time Fly](https://github.com/adsouza/time-fly) loads these 20 baked tables before play starts. Each keeps the path it has under `data/` in the game, which ignores its own copies in Git. The game's [`data/tables/`](https://github.com/adsouza/time-fly/tree/main/data/tables) pins the size and SHA-256 of each one, at a commit of this repository. Keep pinned commits reachable: a published build downloads its own version from here when the deployed game has moved on.
+[Time Fly](https://github.com/adsouza/time-fly) loads these 21 baked tables before play starts. Each keeps the path it has under `data/` in the game, which ignores its own copies in Git. The game's [`data/tables/`](https://github.com/adsouza/time-fly/tree/main/data/tables) pins the size and SHA-256 of each one, at a commit of this repository. Keep pinned commits reachable: a published build downloads its own version from here when the deployed game has moved on.
 
 To update a table, bake it in a checkout of the game and follow [Publishing a new bake](https://github.com/adsouza/time-fly/tree/main/data/tables#publishing-a-new-bake).
 
@@ -11,6 +11,7 @@ Each table is a separate derived database. The game's [dataset catalogue](https:
 | Files | Source | Terms |
 | --- | --- | --- |
 | [`hydrology/harbours.bin`](hydrology/harbours.bin), [`hydrology/islands.bin`](hydrology/islands.bin), [`terrain/shore_ground.bin`](terrain/shore_ground.bin) | © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), via the [Overture Maps](https://docs.overturemaps.org/attribution/) base theme, release 2026-11-18.0 | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) |
+| [`hydrology/lake_outlines.bin`](hydrology/lake_outlines.bin) | © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), via the [Overture Maps](https://docs.overturemaps.org/attribution/) base theme, release 2026-11-18.0; [Natural Earth](https://www.naturalearthdata.com/) 1:10m lakes 5.0.0 (public domain) chose the lakes and draws the 105 that OpenStreetMap lacks or covers poorly | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) |
 | [`buildings/modern/`](buildings/modern/): parking and pitches, cemeteries, building uses, playgrounds | © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), via the [Overture Maps](https://docs.overturemaps.org/attribution/) themes named in the [import notes](https://github.com/adsouza/time-fly/tree/main/data/buildings/modern) | [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) and the terms in those notes |
 | [`hydrology/rivers_hybrid.json`](hydrology/rivers_hybrid.json) | [HydroRIVERS v1](https://www.hydrosheds.org/products/hydrorivers) (Lehner & Grill 2013) with curated courses; see the [hybrid bake](https://github.com/adsouza/time-fly/tree/main/tools/bakers/hybrid) | HydroSHEDS attribution terms |
 | [`hydrology/coast_mask.bin`](hydrology/coast_mask.bin) | [Natural Earth](https://www.naturalearthdata.com/) 1:10m land 5.1.1 | Public domain |
