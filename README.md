@@ -1,6 +1,6 @@
 # Time Fly data
 
-This repository distributes historical and present-day survey geometry and the baked world tables for [Time Fly](https://github.com/adsouza/time-fly). The game requests nearby historical packs by commit. The present-day packs have their own [manifest and credits](sources/modern/).
+This repository distributes historical and present-day survey geometry, railways and the baked world tables for [Time Fly](https://github.com/adsouza/time-fly). The game requests nearby historical packs by commit. The present-day packs have their own [manifest and credits](sources/modern/).
 
 ## Attribution and licence
 
@@ -17,6 +17,10 @@ Dated OpenStreetMap data © [OpenStreetMap contributors](https://www.openstreetm
 ## OpenHistoricalMap surveys
 
 The [OpenHistoricalMap inventory and credits](sources/historical/) cover buildings, industrial sites, roads and political geography. Feature-specific terms apply. The game pins these files separately from the dated OpenStreetMap surveys. [Today's districts](sources/historical/README.md#todays-districts), from Overture Maps, are pinned with them.
+
+## Railways
+
+`railways/` holds the 604 baked tiles of the world's railways, past and present. The [railway notes](railways/) list their sources and terms.
 
 ## World tables
 
