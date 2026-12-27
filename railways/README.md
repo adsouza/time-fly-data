@@ -4,6 +4,8 @@ The 604 tiles here hold the world's railways, past and present, as [Time Fly](ht
 
 Each `N.rail` is one 5-degree tile, uncompressed. The game's [railway notes](https://github.com/adsouza/time-fly/blob/main/data/README.md#railway-tracks) describe the format, the selection rules and the bake.
 
+The tracks are not a copy of the sources. The bake joins tracks that the sources break, so that trains can run on, and rounds the corners between them. The added track is a guess.
+
 ## Credits and terms
 
 The tiles are a derived database under the [Open Database Licence 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
