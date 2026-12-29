@@ -13,7 +13,8 @@ Dated OpenStreetMap data © [OpenStreetMap contributors](https://www.openstreetm
 - `modern-streets/` contains 9,195 street detail packs, one for each street pack.
 - `modern-piers/` contains 227 waterfront packs.
 - `modern-golf/` contains 482 golf course packs.
-- [Modern sources](sources/modern/) includes the indexes, source records, checksums and attribution for these five separate databases.
+- `modern-power/` contains 806 power line packs.
+- [Modern sources](sources/modern/) includes the indexes, source records, checksums and attribution for these six separate databases.
 
 ## OpenHistoricalMap surveys
 
