@@ -25,7 +25,7 @@ The [OpenHistoricalMap inventory and credits](sources/historical/) cover buildin
 
 ## World tables
 
-`tables/` holds the 20 baked tables the game loads before play: shores, rivers, forests, relief, land use, settlements and city outlines. The [table inventory](tables/) lists the source and terms of each one.
+`tables/` holds the 25 baked tables the game loads before play: shores, rivers, forests, relief, land use, settlements and city outlines. The [table inventory](tables/) lists the source and terms of each one.
 
 ## Visual references
 
