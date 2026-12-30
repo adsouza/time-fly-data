@@ -22,7 +22,7 @@ The [OpenHistoricalMap inventory and credits](sources/historical/) cover buildin
 
 ## Railways
 
-`railways/` holds the 604 baked tiles of the world's railways, past and present. The [railway notes](railways/) list their sources and terms.
+`railways/` holds the 604 baked tiles of the world's railways, past and present, and `railways-web/` the same tiles compressed for the browser game. The [railway notes](railways/) list their sources and terms.
 
 ## World tables
 
