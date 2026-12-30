@@ -34,9 +34,10 @@ The [screenshot index](screenshots/) links to 370 review images organized by the
 
 ## Dated OpenStreetMap surveys
 
-- `osm-buildings/` contains 2,630 independently downloadable building packs.
-- `osm-roads/` contains 1,165 road and path packs.
+- `osm-buildings/` contains 2,647 independently downloadable building packs.
+- `osm-roads/` contains 1,168 road and path packs.
 - `sources/buildings/` and `sources/roads/` contain the spatial and temporal indexes, worldwide selection counts and compressed ledgers of original date tags.
 - [Maputo in 2018](sources/maputo-2018/) contributes one additional road pack and five building packs to those totals, with separate observation ledgers and source attribution.
+- [Old Paris](sources/old-paris/) contributes 17 building packs and three road packs: today's buildings by the year they were built, from Apur, and the streets and houses of the Vasserot atlas.
 
 See the [selection rules, pack format and reproduction instructions](https://github.com/adsouza/time-fly/tree/main/data/osm/history) in the game repository. A feature's date does not guarantee that its modern shape matches the historical one.
