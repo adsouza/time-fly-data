@@ -32912,179 +32912,185 @@
         "wings": 6
       }
     },
-    "model-wuerzburg": {
+    "model-guanajuato": {
       "first_pack": 4864,
-      "packs": 3,
-      "buildings": 37633,
-      "heights": {
-        "reported": 13886,
-        "floors": 4787,
-        "open_buildings_2023": 0,
-        "ghsl_2018": 18958,
-        "default": 52,
-        "podium": 71,
-        "part_height": 592,
-        "part_floors": 122
-      },
-      "street_fits": {
-        "large": 257,
-        "conflicts": 80,
-        "fitted": 67,
-        "wings": 305
-      }
-    },
-    "model-bamberg": {
-      "first_pack": 4867,
       "packs": 2,
-      "buildings": 30777,
+      "buildings": 22634,
       "heights": {
-        "reported": 8018,
-        "floors": 14958,
-        "open_buildings_2023": 0,
-        "ghsl_2018": 7829,
-        "default": 33,
-        "part_floors": 216,
-        "part_height": 40,
-        "podium": 8
+        "reported": 32,
+        "floors": 313,
+        "open_buildings_2023": 22339,
+        "ghsl_2018": 37,
+        "default": 2,
+        "podium": 6,
+        "part_height": 40
       },
       "street_fits": {
-        "large": 201,
-        "conflicts": 51,
-        "fitted": 44,
-        "wings": 196
+        "large": 45,
+        "conflicts": 26,
+        "fitted": 22,
+        "wings": 118
       }
     },
-    "model-regensburg": {
-      "first_pack": 4869,
-      "packs": 3,
-      "buildings": 36026,
+    "model-morelia": {
+      "first_pack": 4866,
+      "packs": 6,
+      "buildings": 95502,
       "heights": {
-        "reported": 12445,
-        "floors": 9597,
-        "open_buildings_2023": 0,
-        "ghsl_2018": 14182,
-        "default": 12,
-        "part_floors": 385,
-        "part_height": 118,
-        "podium": 37
+        "reported": 160,
+        "floors": 436,
+        "open_buildings_2023": 95212,
+        "ghsl_2018": 267,
+        "default": 3,
+        "part_height": 160,
+        "podium": 23,
+        "part_floors": 2
       },
       "street_fits": {
-        "large": 327,
-        "conflicts": 100,
-        "fitted": 82,
-        "wings": 444
+        "large": 473,
+        "conflicts": 232,
+        "fitted": 176,
+        "wings": 780
       }
     },
-    "model-bayreuth": {
+    "model-zacatecas": {
       "first_pack": 4872,
-      "packs": 2,
-      "buildings": 25766,
+      "packs": 3,
+      "buildings": 44696,
       "heights": {
-        "reported": 7638,
-        "floors": 2049,
-        "open_buildings_2023": 0,
-        "ghsl_2018": 16313,
-        "default": 15,
-        "part_floors": 3
+        "reported": 2,
+        "floors": 12,
+        "open_buildings_2023": 44683,
+        "ghsl_2018": 79,
+        "default": 4
       },
       "street_fits": {
-        "large": 184,
-        "conflicts": 80,
-        "fitted": 61,
-        "wings": 311
+        "large": 81,
+        "conflicts": 43,
+        "fitted": 32,
+        "wings": 116
       }
     },
-    "model-wies": {
-      "first_pack": 4874,
-      "packs": 1,
-      "buildings": 3264,
+    "model-queretaro": {
+      "first_pack": 4875,
+      "packs": 6,
+      "buildings": 81430,
       "heights": {
-        "reported": 1803,
+        "reported": 191,
+        "floors": 179,
+        "open_buildings_2023": 81443,
+        "ghsl_2018": 291,
+        "default": 1,
+        "part_height": 62,
+        "podium": 4
+      },
+      "street_fits": {
+        "large": 480,
+        "conflicts": 265,
+        "fitted": 193,
+        "wings": 873
+      }
+    },
+    "model-campeche": {
+      "first_pack": 4881,
+      "packs": 4,
+      "buildings": 62614,
+      "heights": {
+        "reported": 19,
+        "floors": 34,
+        "open_buildings_2023": 62562,
+        "ghsl_2018": 115,
+        "default": 1
+      },
+      "street_fits": {
+        "large": 86,
+        "conflicts": 47,
+        "fitted": 35,
+        "wings": 152
+      }
+    },
+    "model-tlacotalpan": {
+      "first_pack": 4885,
+      "packs": 1,
+      "buildings": 4039,
+      "heights": {
+        "reported": 2,
         "floors": 0,
-        "open_buildings_2023": 0,
-        "ghsl_2018": 1407,
-        "default": 54
+        "open_buildings_2023": 4033,
+        "ghsl_2018": 6,
+        "default": 1
       },
       "street_fits": {
         "large": 2,
         "conflicts": 1,
-        "fitted": 0,
-        "wings": 0
+        "fitted": 1,
+        "wings": 4
       }
     },
-    "model-augsburg": {
-      "first_pack": 4875,
-      "packs": 4,
-      "buildings": 54182,
-      "heights": {
-        "reported": 16599,
-        "floors": 9697,
-        "open_buildings_2023": 0,
-        "ghsl_2018": 26791,
-        "default": 17,
-        "podium": 601,
-        "part_floors": 2495,
-        "part_height": 1306
-      },
-      "street_fits": {
-        "large": 426,
-        "conflicts": 140,
-        "fitted": 123,
-        "wings": 495
-      }
-    },
-    "model-kassel": {
-      "first_pack": 4879,
-      "packs": 2,
-      "buildings": 30963,
-      "heights": {
-        "reported": 15528,
-        "floors": 5987,
-        "open_buildings_2023": 0,
-        "ghsl_2018": 9492,
-        "default": 33,
-        "part_floors": 121,
-        "podium": 16,
-        "part_height": 112
-      },
-      "street_fits": {
-        "large": 93,
-        "conflicts": 44,
-        "fitted": 34,
-        "wings": 174
-      }
-    },
-    "model-voelklingen": {
-      "first_pack": 4881,
+    "model-san-miguel": {
+      "first_pack": 4886,
       "packs": 3,
-      "buildings": 36571,
+      "buildings": 33564,
       "heights": {
-        "reported": 8855,
-        "floors": 475,
-        "open_buildings_2023": 0,
-        "ghsl_2018": 27260,
-        "default": 113,
-        "part_floors": 10,
-        "part_height": 2,
-        "podium": 6
+        "reported": 0,
+        "floors": 4,
+        "open_buildings_2023": 33512,
+        "ghsl_2018": 91,
+        "default": 9
       },
       "street_fits": {
-        "large": 116,
-        "conflicts": 49,
-        "fitted": 42,
-        "wings": 183
+        "large": 43,
+        "conflicts": 17,
+        "fitted": 13,
+        "wings": 65
+      }
+    },
+    "model-jalpan": {
+      "first_pack": 4889,
+      "packs": 1,
+      "buildings": 6632,
+      "heights": {
+        "reported": 0,
+        "floors": 1,
+        "open_buildings_2023": 6612,
+        "ghsl_2018": 18,
+        "default": 2
+      },
+      "street_fits": {
+        "large": 16,
+        "conflicts": 3,
+        "fitted": 2,
+        "wings": 3
+      }
+    },
+    "model-huejotzingo": {
+      "first_pack": 4890,
+      "packs": 2,
+      "buildings": 26018,
+      "heights": {
+        "reported": 0,
+        "floors": 5,
+        "open_buildings_2023": 25962,
+        "ghsl_2018": 101,
+        "default": 14
+      },
+      "street_fits": {
+        "large": 115,
+        "conflicts": 26,
+        "fitted": 23,
+        "wings": 87
       }
     }
   },
-  "buildings": 62670563,
-  "records": 63738671,
-  "bytes": 551312036,
+  "buildings": 62792510,
+  "records": 63856614,
+  "bytes": 552316812,
   "street_fits": {
     "minimum_area_m2": 2500,
     "minimum_coverage": 0.6,
-    "large": 365467,
-    "conflicts": 128802,
-    "fitted": 97881,
-    "wings": 457393
+    "large": 365202,
+    "conflicts": 128917,
+    "fitted": 97925,
+    "wings": 457483
   }
 }
